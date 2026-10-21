@@ -1,6 +1,20 @@
 // News items remain available as a permanent archive.
 window.NEWS = [
   {
+    category: "talks",
+    date: "2026-10-21",
+    eventDate: "2027-03-22",
+    href: "https://conferences.cirm-math.fr/3748.html",
+    linkText: {
+      en: "Regularity, effective behavior and asymptotic flows for models of fluid mechanics",
+      ja: "Regularity, effective behavior and asymptotic flows for models of fluid mechanics"
+    },
+    text: {
+      en: "From March 22 to 26, 2027, I will give a talk at Regularity, effective behavior and asymptotic flows for models of fluid mechanics (CIRM).",
+      ja: "2027年3月22日から26日にCIRMで開催されるRegularity, effective behavior and asymptotic flows for models of fluid mechanicsにて講演します．"
+    }
+  },
+  {
     category: "other",
     date: "2026-09-02",
     href: {
