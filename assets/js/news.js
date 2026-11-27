@@ -1,6 +1,19 @@
 // News items remain available as a permanent archive.
 window.NEWS = [
   {
+    category: "other",
+    date: "2026-11-27",
+    href: "https://nk-science.nikkei.com/atcl/mag/20270101/",
+    linkText: {
+      en: "the January 2027 issue of Nikkei Science",
+      ja: "『日経サイエンス』2027年1月号"
+    },
+    text: {
+      en: "I was interviewed about the Navier-Stokes Millennium Prize Problem for the January 2027 issue of Nikkei Science.",
+      ja: "『日経サイエンス』2027年1月号の特集「AI数学の衝撃」に関連して，Navier-Stokes方程式に関するミレニアム懸賞問題について取材を受けました．"
+    }
+  },
+  {
     category: "talks",
     date: "2026-10-21",
     eventDate: "2027-03-22",
