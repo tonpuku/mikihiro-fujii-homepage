@@ -1,6 +1,23 @@
 // News items remain available as a permanent archive.
 window.NEWS = [
   {
+    category: "talks",
+    date: "2026-12-18",
+    eventDate: "2027-03-28",
+    href: {
+      en: "https://www.mathsoc.jp/en/meeting/shizuoka27mar/",
+      ja: "https://www.mathsoc.jp/activity/meeting/shizuoka27mar/index.html"
+    },
+    linkText: {
+      en: "MSJ Spring Meeting 2027",
+      ja: "日本数学会2027年度年会（創立150年記念年会）"
+    },
+    text: {
+      en: "I will give a special lecture at the MSJ Spring Meeting 2027, the society's 150th anniversary meeting, to be held March 28–31 at Shizuoka University's Hamamatsu Campus.",
+      ja: "2027年3月28日から31日まで静岡大学浜松キャンパスで開催される日本数学会2027年度年会（創立150年記念年会）にて特別講演を行います．"
+    }
+  },
+  {
     category: "other",
     date: "2026-11-27",
     href: "https://nk-science.nikkei.com/atcl/mag/20270101/",
@@ -25,6 +42,19 @@ window.NEWS = [
     text: {
       en: "From March 22 to 26, 2027, I will give a talk at Regularity, effective behavior and asymptotic flows for models of fluid mechanics (CIRM).",
       ja: "2027年3月22日から26日にCIRMで開催されるRegularity, effective behavior and asymptotic flows for models of fluid mechanicsにて講演します．"
+    }
+  },
+  {
+    category: "other",
+    date: "2026-09-17",
+    href: "https://www.nagoya-cu.ac.jp/nsc/outline/20260701a/",
+    linkText: {
+      en: "Research Achievement Recognition Program",
+      ja: "研究成果顕彰"
+    },
+    text: {
+      en: "My research was selected for recognition under Nagoya City University's FY 2026 Research Achievement Recognition Program.",
+      ja: "名古屋市立大学の2026年度研究成果顕彰の対象に選ばれました．"
     }
   },
   {
