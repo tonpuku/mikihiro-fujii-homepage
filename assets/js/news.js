@@ -10,11 +10,11 @@ window.NEWS = [
     },
     linkText: {
       en: "MSJ Spring Meeting 2027",
-      ja: "日本数学会2027年度年会（創立150年記念年会）"
+      ja: "日本数学会2027年度年会"
     },
     text: {
-      en: "I will give a special lecture at the MSJ Spring Meeting 2027, the society's 150th anniversary meeting, to be held March 28–31 at Shizuoka University's Hamamatsu Campus.",
-      ja: "2027年3月28日から31日まで静岡大学浜松キャンパスで開催される日本数学会2027年度年会（創立150年記念年会）にて特別講演を行います．"
+      en: "I will give a special lecture at the MSJ Spring Meeting 2027, to be held March 28–31 at Shizuoka University's Hamamatsu Campus.",
+      ja: "2027年3月28日から31日まで静岡大学浜松キャンパスで開催される日本数学会2027年度年会にて特別講演を行います．"
     }
   },
   {
