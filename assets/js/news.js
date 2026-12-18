@@ -59,6 +59,19 @@ window.NEWS = [
   },
   {
     category: "other",
+    date: "2026-09-16",
+    href: "research.html#research-funding",
+    linkText: {
+      en: "Special Research Encouragement Grant for International Exchange",
+      ja: "特別研究奨励費（国際交流の推進事業）"
+    },
+    text: {
+      en: "I was selected for Nagoya City University's FY 2026 Special Research Encouragement Grant for International Exchange.",
+      ja: "名古屋市立大学の2026年度特別研究奨励費（国際交流の推進事業）に採択されました．"
+    }
+  },
+  {
+    category: "other",
     date: "2026-09-02",
     href: {
       en: "https://www.mathsoc.jp/en/publicity/takebe2026-en.html",
